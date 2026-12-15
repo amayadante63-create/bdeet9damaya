@@ -1,4 +1,4 @@
-.. Escriba la función mayores_que(x, valores) que cuente cuántos valores en la lista valores son mayores que x:
+1.. Escriba la función mayores_que(x, valores) que cuente cuántos valores en la lista valores son mayores que x:
 
 2.. Escriba un programa que pregunte al usuario cuántos datos ingresará, a continuación le pida que ingrese los datos uno por uno, y finalmente entregue como salida cuántos de los datos ingresados son mayores que el promedio.
 
